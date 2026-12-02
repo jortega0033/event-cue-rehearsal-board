@@ -8,3 +8,4 @@ All notable changes to this project are recorded here, in the [Keep a Changelog]
 
 - Delivery tooling: CI workflow, pull request and issue templates, `next-ticket` driver with a merge rule, UI quality rules and the `ui-ux-pro-max` and `unslop` skills.
 - Design tokens (Pipenzo Flow look) and their rules.
+- Runnable scaffold: `cue_board` package skeleton, stub commands, smoke tests and the `test` CI job.

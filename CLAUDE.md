@@ -6,7 +6,7 @@ Working instructions for this repository. Read this file first, then the documen
 
 An offline workbench for a volunteer caller: edit a draft rundown, publish an immutable version, rehearse it with one visible next cue, explicit holds and optional skips, restart and recover the same cue, and read the run from a second tab. Python 3.12 standard library and SQLite, `127.0.0.1` only, fictional data (the Reading Night fixture).
 
-**Nothing is implemented yet.** The repository holds the plan, the delivery tooling and the backlog in epic #1. Commands marked planned below do not work yet. Do not describe a planned thing as working, and do not claim a passing baseline: there is none.
+**Only the scaffold exists, with no product behaviour.** The repository holds the plan, the delivery tooling, a runnable package skeleton and the backlog in epic #1. Commands marked planned below do not work yet. Do not describe a planned thing as working, and do not claim a passing baseline: there is none.
 
 ## Sources of truth
 
@@ -38,8 +38,8 @@ Python 3.12 or 3.13. No install step is needed.
 
 | Purpose | Command | Status |
 |---|---|---|
-| Tests | `python -m unittest discover -s tests` | planned: real with the scaffold |
-| Help and version | `python -m cue_board --help` | planned: real with the scaffold |
+| Tests | `python -m unittest discover -s tests` | real (scaffold) |
+| Help and version | `python -m cue_board --help` | real (scaffold) |
 | Check the host | `python -m cue_board preflight` | planned |
 | Create a workspace | `python -m cue_board init --data-dir ./data` | planned |
 | Run the app | `python -m cue_board serve --port 8768 --data-dir ./data` | planned |
