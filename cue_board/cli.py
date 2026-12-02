@@ -5,7 +5,7 @@ import sys
 from cue_board import __version__
 
 # Parent ticket that builds each command.
-STUBS = {"preflight": 2, "init": 2, "serve": 5}
+STUBS = {"preflight": 2, "init": 2, "serve": 2}
 
 
 def main(argv=None):

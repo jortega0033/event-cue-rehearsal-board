@@ -6,7 +6,7 @@ Working instructions for this repository. Read this file first, then the documen
 
 An offline workbench for a volunteer caller: edit a draft rundown, publish an immutable version, rehearse it with one visible next cue, explicit holds and optional skips, restart and recover the same cue, and read the run from a second tab. Python 3.12 standard library and SQLite, `127.0.0.1` only, fictional data (the Reading Night fixture).
 
-**Only the scaffold exists, with no product behaviour.** The repository holds the plan, the delivery tooling, a runnable package skeleton and the backlog in epic #1. Commands marked planned below do not work yet. Do not describe a planned thing as working, and do not claim a passing baseline: there is none.
+**Only the scaffold exists, with no product behaviour.** The repository holds the plan, the delivery tooling, a runnable package skeleton and the backlog in epic #1. Commands marked planned below do not work yet. Do not describe a planned thing as working, and do not claim a passing baseline beyond the scaffold smoke tests.
 
 ## Sources of truth
 
