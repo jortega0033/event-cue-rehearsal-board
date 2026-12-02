@@ -56,5 +56,16 @@
       "PowerShell(git push origin HEAD:main *)",
       "PowerShell(git push --force-with-lease *)"
     ]
+  },
+  "extraKnownMarketplaces": {
+    "egm": {
+      "source": {
+        "source": "github",
+        "repo": "google/elephant-goldfish-model"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "egm@egm": true
   }
 }
