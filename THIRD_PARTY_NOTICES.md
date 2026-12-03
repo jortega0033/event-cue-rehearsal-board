@@ -18,3 +18,7 @@ Claude Code installs these plugins from upstream when a person who opens this re
 | Plugin | Upstream | Licence | Version the kit tested |
 |---|---|---|---|
 | `egm@egm` | https://github.com/google/elephant-goldfish-model | Apache-2.0 | 0.1.1 |
+
+## Written for this repository
+
+The SDLC kit's own files are by the repository owner and are under this repository's MIT licence ([LICENSE](LICENSE)): `.claude/skills/implement-ticket/`, `.claude/skills/next-ticket/`, `.claude/skills/tech-spec/`, `.claude/settings.json`, `.claude/sdlc-kit.json`. Each of those skill folders and `.claude/hooks/` also carries a copy as `LICENSE`.
